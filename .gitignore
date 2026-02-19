@@ -1,0 +1,11 @@
+/vendor/
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/tmp/*
+!writable/uploads/.gitkeep
+
+.env
+*.log
+*.DS_Store
+Thumbs.db
