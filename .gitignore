@@ -1,0 +1,17 @@
+/vendor/
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/tmp/*
+!writable/uploads/.gitkeep
+
+.env
+*.log
+*.DS_Store
+Thumbs.db
+
+# Duplicate fonts
+/public/assets/fonts/
+
+# Debug bar files
+/writable/debugbar/*.json
